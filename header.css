@@ -81,7 +81,10 @@
 }
 
 .searchBar, 
-.voice {
+.voice,
+.notifications,
+.upload-container,
+.ytapps-container {
     position: relative;
     display: flex;
     justify-content: center;
@@ -89,7 +92,11 @@
 }
 
 .search .tool-tip, 
-.voice .tool-tip {
+.voice .tool-tip,
+.notifications .tool-tip,
+.upload-container .tool-tip,
+.ytapps-container .tool-tip
+    {
     position: absolute;
     bottom: -30px;
     background-color: gray;
@@ -101,9 +108,15 @@
     transition: all 0.15s ease;
     pointer-events: none;
     white-space: nowrap;
+    font-family: Roboto, Arial;
 }
 
-.search:hover .tool-tip, .voice:hover .tool-tip {
+.search:hover .tool-tip, 
+.voice:hover .tool-tip,
+.notifications:hover .tool-tip,
+.upload-container:hover .tool-tip,
+.ytapps-container:hover .tool-tip
+    {
     opacity: 1;
 }
 

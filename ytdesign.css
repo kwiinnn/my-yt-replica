@@ -11,6 +11,24 @@
     row-gap: 40px;
 }
 
+@media (max-width: 1200px) {
+    .vid-prev {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+@media (max-width: 900px) {
+    .vid-prev {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .vid-prev {
+        grid-template-columns: 1fr;
+    }
+}
+
 .info-grid {
     display: grid;
     grid-template-columns: 50px 1fr;
